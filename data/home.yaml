@@ -24,7 +24,7 @@ hero:
   photo: {}           # e.g. { file: circle-time.jpg, alt: "Toddlers and parents singing in a circle", focus: "50% 40%" }
 
 classes:
-  heading: Four classes a week
+  heading: Our weekly classes
   intro: Each class meets once a week for two hours (90 minutes in the evening). Pick the one that fits your child's age and your week.
   more_label: Class details, dates and registration
   more_url: classes/

@@ -18,8 +18,8 @@ terms:
     parent_ed: true
   - id: winter
     name: Winter Term
-    start: "2027-01-12"          # TODO
-    end: ""
+    start: 2027-01-12
+    end: 2027-03-18
     color: "#2b5d87"
     tint: "#d3e5f2"
     icon: snowflake
@@ -47,3 +47,5 @@ dates:
   - { date: 2026-08-08, label: Registration opens for Fall classes }
   - { date: 2026-09-03, label: Fall Family Welcome Night }
   - { date: 2026-09-08, label: First day of Fall classes }
+  - { date: 2027-01-12, label: Winter quarter begins }
+  - { date: 2027-03-18, label: Last day of Winter classes }

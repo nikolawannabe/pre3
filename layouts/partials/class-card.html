@@ -1,5 +1,6 @@
 {{- /*
-  One class as a card in its brand color: name, day and time, ages, and a waitlist badge when it's full.
+  One class as a card in its brand color: name, day and time, ages, and a badge when it's full (waitlist) or
+  taking a term off (not_running).
   Takes a class from data/classes.yaml. Used on the home page, /classes/ and the style guide.
   Styles: assets/ananke/css/classes.css.
 */ -}}
@@ -9,4 +10,5 @@
   <p class="class-card__ages">{{ .age_label }}{{ if .mixed_age }} · mixed ages{{ end }}</p>
   {{- with .note }}<p class="class-card__note">{{ . }}</p>{{ end }}
   {{- if .waitlist }}<p class="class-card__status">Waitlist</p>{{ end }}
+  {{- with .not_running }}<p class="class-card__status">Not running {{ . }}</p>{{ end }}
 </article>

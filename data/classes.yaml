@@ -6,6 +6,8 @@
 #   color_var: the brand color pair the class uses (assets/ananke/css/brand.css), e.g. lupine →
 #     --brand-lupine (pastel card) and --brand-lupine-deep (edge and badges).
 #   waitlist: true while the class is full. Families can still register on Jovial to join the waitlist.
+#   not_running: optional, the term a class is taking off, e.g. Winter 2027; its card says "Not running Winter 2027".
+#     Delete the line when the class is back.
 
 age_note: Ages are your child's age in September.
 classes_per_term: 10        # each class meets once a week, 10 times a term
@@ -20,6 +22,7 @@ classes:
     age_label: 10 months – 24 months
     color_var: lupine
     waitlist: false
+    not_running: Winter 2027
   - id: wednesday
     name: Wednesday Class
     day: Wednesday
@@ -28,7 +31,7 @@ classes:
     ages: { from: 18, to: 42 }
     age_label: 18 months – 3½ years
     color_var: salmonberry
-    waitlist: true
+    waitlist: false
   - id: thursday-morning
     name: Thursday Morning Class
     day: Thursday
@@ -38,7 +41,7 @@ classes:
     age_label: 10 months – 3½ years
     mixed_age: true
     color_var: glacier
-    waitlist: true
+    waitlist: false
   - id: thursday-evening
     name: Thursday Evening Class
     day: Thursday
