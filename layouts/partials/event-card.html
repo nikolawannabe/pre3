@@ -12,7 +12,7 @@
 {{- $decoration := partial "event-decoration.html" . -}}
 {{- $style := slice -}}
 {{- with $term }}{{ $style = $style | append (printf "--term: %s; --term-tint: %s" .color .tint) }}{{ end -}}
-{{- with $decoration }}{{ $style = $style | append (printf "--decoration-tint: var(--brand-%s)" .tint) }}{{ end -}}
+{{- with $decoration }}{{ $style = $style | append (printf "--decoration-tint: %s" (partial "decoration-color.html" (dict "color" .tint "deep" false))) }}{{ end -}}
 <article class="event-card{{ if $decoration }} event-card--decorated{{ end }}"{{ with $style }} style="{{ delimit . "; " | safeCSS }}"{{ end }}
          {{- if ge $lastDay (now.Format "2006-01-02") }} data-hide-after="{{ $lastDay }}"{{ end }}>
   {{- with $decoration }}{{ partial "garland.html" (dict "decoration" . "count" 9 "class" "garland--card") }}{{ end }}

@@ -1,0 +1,10 @@
+{{- /*
+  A decoration's color (data/event-decorations.yaml) as a CSS value. A brand color name becomes its variable from
+  brand.css; a hex color (a partner's own color) is used as it is. No markup here.
+  Takes a dict: "color", and "deep" (true for the deep shade, for icons; false for the pastel, for backgrounds).
+*/ -}}
+{{- $css := .color -}}
+{{- if not (hasPrefix .color "#") -}}
+  {{- $css = printf "var(--brand-%s%s)" .color (cond .deep "-deep" "") -}}
+{{- end -}}
+{{- return $css -}}

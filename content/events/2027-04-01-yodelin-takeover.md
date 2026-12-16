@@ -2,6 +2,7 @@
 title: "Yodelin Pre-3 Takeover"
 date: 2027-04-01T00:00:00-07:00
 allDay: true   # TODO: add the hours when they're known
+decoration: yodelin # garland on its card and page (data/event-decorations.yaml)
 audience: public
 description: "Eat at Yodelin and support Pre-3: part of your bill comes back to us."
 ---

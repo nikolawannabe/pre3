@@ -34,6 +34,17 @@
 .garland__sparkle { width: 0.55em; height: 0.55em; translate: 0 0.2em; animation: garland-twinkle 2.2s ease-in-out infinite; animation-delay: calc(var(--garland-step) * -0.6s); }
 .garland__sparkle--high { translate: 0 -0.45em; }
 
+/* Small icons between the others instead of sparkles (a decoration's "between"). They take more room than
+   sparkles, so the whole garland is a little smaller on phones. */
+.garland__icon--between { width: 0.7em; height: 0.7em; translate: 0 0.3em; }
+/* only these sway; the bigger icons hold still, so there isn't too much motion */
+.garland--filled .garland__icon:not(.garland__icon--between) { animation: none; }
+.garland__icon--high { translate: 0 -0.3em; }
+@media (max-width: 34em) {
+  .garland--filled { gap: 0.3rem; font-size: 1.1rem; }
+  .garland--card.garland--filled { gap: 0; }
+}
+
 @keyframes garland-sway {
   0%, 100% { transform: rotate(-12deg) scale(1); }
   50% { transform: rotate(12deg) scale(1.12); }

@@ -1,20 +1,42 @@
 # Decorations for festive events. An event picks one with `decoration: holiday` in its front matter, and then
 # its card (home page, events list) gets a garland of icons across the top and a soft tint, and its own page
-# gets a bigger garland under the date and place. Icons are the seasonal ones in partials/term-icons.html
-# (maple, snowflake, flower, sun); colors are brand color names from brand.css, drawn in their deep shades.
+# gets a bigger garland under the date and place.
+#
+# Each decoration:
+#   icons: one or more, taking turns along the garland, from partials/term-icons.html: maple, snowflake, flower,
+#     sun, pizza, bowl, fish, mushroom, olive, pepperoni, crab.
+#   tint: the soft color at the top of the card.
+#   colors: the icons' colors, taking turns.
+#   between: optional, small icons to go between the others, taking turns; without it they are twinkling sparkles.
+#   between_color: optional, one color for whatever goes between; without it, the icons' colors.
+# A color is a brand color name from brand.css (icons use its deep shade, the tint its pastel), or a hex color.
 holiday:
-  icon: snowflake
+  icons: [snowflake]
   tint: glacier
   colors: [glacier, lupine, salmonberry, fern]
 fall:
-  icon: maple
+  icons: [maple]
   tint: salmonberry
   colors: [salmonberry, fern, salmonberry, lupine]
 spring:
-  icon: flower
+  icons: [flower]
   tint: fern
   colors: [lupine, salmonberry, fern, glacier]
 summer:
-  icon: sun
+  icons: [sun]
   tint: salmonberry
   colors: [salmonberry, glacier, fern, lupine]
+
+# Restaurant fundraisers, in the restaurant's own colors (from its website, December 2026). An exception to the
+# Pre-3 palette for the garland and tint only; the rest of the card keeps the brand colors. Don't use their logos.
+papa-murphys:
+  icons: [pizza]
+  between: [mushroom, olive, pepperoni]
+  tint: "#fbdcd9"
+  colors: ["#da291c"]
+yodelin:
+  icons: [fish, bowl]   # its logo is a fish print, and it serves broth bowls
+  between: [crab]
+  tint: "#e2e2e2"
+  colors: ["#1a1a1a"]
+  between_color: "#6628d2"
