@@ -1,4 +1,5 @@
 # The people families meet at Pre-3, shown on /about/ ({{< people >}}). From the co-op's Google Site, October 2026.
+# bio: optional, a few sentences; leave the line out until there is one.
 # photo: optional, a file in assets/images/people/ (shown as a circle); without one, the person's initials show.
 
 teachers:
@@ -13,11 +14,16 @@ teachers:
       photo: shelby-simmons.jpg   # cropped to the teacher from the old site's photo
       bio: Shelby is a certified elementary teacher who has taught since 2016, in East Wenatchee and Port Angeles. She joined the co-op as a parent with her son before joining the teaching team. Her favorite part of teaching is celebrating each child's growth.
 
-# Parent educators lead the weekly grown-ups' discussion in Fall, Winter and Spring. New parent educators
-# are being hired; list them here once they are.
+# Parent educators lead the weekly grown-ups' discussion in Fall, Winter and Spring. If the list is ever
+# empty ( people: [] ), the page shows empty_note instead.
 parent_educators:
   heading: Parent educators
-  people: []
+  people:
+    - name: Nicole Harris
+      role: Parent educator
+      bio: Nicole joined us as a parent educator in 2026. Bio coming soon!
+      photo: nicole-harris.jpg   # cropped to a square around the face
+      # TODO: add Nicole's bio here (bio: ...) when it arrives
   empty_note: We're welcoming new parent educators soon. Check back to meet them.
 
 # Quotes from Pre-3 parents (the home page shows one of its own, in data/home.yaml)

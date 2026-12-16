@@ -2,8 +2,8 @@
   A group of people from data/people.yaml, with a photo or their initials and a short bio.
   Usage: {{< people "teachers" >}} or {{< people "parent_educators" >}}. Styles: about.css.
 */ -}}
-{{- with index site.Data.people (.Get 0) }}
-<h2>{{ .heading }}</h2>
+{{- with index hugo.Data.people (.Get 0) }}
+<h2 id="{{ anchorize .heading }}">{{ .heading }}</h2>
 {{- with .people }}
 <div class="people">
   {{- range . }}
@@ -18,7 +18,9 @@
       <div>
         <h3 class="person__name">{{ .name }}</h3>
         <p class="person__role">{{ .role }}</p>
-        <p class="person__bio">{{ .bio }}</p>
+        {{- with .bio }}
+        <p class="person__bio">{{ . }}</p>
+        {{- end }}
       </div>
     </article>
   {{- end }}

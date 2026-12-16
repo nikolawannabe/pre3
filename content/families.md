@@ -36,8 +36,10 @@ Parenting, especially for new parents, can feel isolating. Talking it through ea
 stage is one of the best parts of Pre-3, and many families make lasting friendships here.
 
 {{< callout >}}
-We're welcoming new parent educators soon. Parent education is simply about learning together; there are no
-credits, grades or certificates.
+Welcome to [Nicole Harris]({{< relref "/about#parent-educators" >}}), our new parent educator! We're looking for
+one more: send a resume, 2–3 references and a letter of interest to
+[pre3boardchair@gmail.com](mailto:pre3boardchair@gmail.com). Parent education is simply about learning together;
+there are no credits, grades or certificates.
 {{< /callout >}}
 
 ## Family events
