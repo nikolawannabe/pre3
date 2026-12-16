@@ -8,13 +8,13 @@
 {{ end }}
 
 {{ define "main" }}
-  {{ $home := site.Data.home }}
+  {{ $home := hugo.Data.home }}
   <div class="home">
     {{ partial "home/hero.html" $home.hero }}
     {{ partial "home/classes.html" $home.classes }}
     {{ partial "home/values.html" $home.values }}
     <section class="home-section">
-      {{ partial "sample-day.html" site.Data.classes.sample_day }}
+      {{ partial "sample-day.html" hugo.Data.classes.sample_day }}
     </section>
     {{ partial "home/quote.html" $home.quote }}
     {{ partial "home/events.html" $home.events_heading }}

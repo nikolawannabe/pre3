@@ -42,7 +42,7 @@ All generated code must be human readable and editable, and properly designed wi
 
 ## Local server
 
-- The snap `hugo` can't run inside Claude's sandbox; run `/snap/hugo/current/bin/hugo` with the sandbox off.
+- Hugo is installed at `/usr/local/bin/hugo` (no longer the snap). Run `hugo version` before testing.
 - Hugo with libsass rejects modern CSS color syntax like `rgb(0 0 0 / 0.1)`; use `rgba(0, 0, 0, 0.1)`. It also
   rejects CSS `min()`, `max()` and `clamp()` with mixed units; use max-width and media queries instead.
 - `hugo server` doesn't pick up edits to the `custom_css` stylesheets until it restarts or `hugo.toml` changes.

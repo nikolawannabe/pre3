@@ -2,8 +2,8 @@
   Registration fee, tuition and tuition assistance, from data/classes.yaml "fees".
   Until the new amounts are set, it says to ask the Membership Coordinator. Usage: {{< fees >}}
 */ -}}
-{{- $fees := site.Data.classes.fees -}}
-{{- $c := site.Data.contact -}}
+{{- $fees := hugo.Data.classes.fees -}}
+{{- $c := hugo.Data.contact -}}
 <div class="callout">
   {{- if or $fees.registration $fees.tuition }}
     <ul class="fees__list">

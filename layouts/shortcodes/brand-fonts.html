@@ -5,7 +5,7 @@
 <section class="brand-section">
   <h2>Fonts</h2>
   <div class="brand-fonts">
-    {{- range site.Data.brand.fonts }}
+    {{- range hugo.Data.brand.fonts }}
       <article class="brand-font brand-font--{{ .var }}">
         <p class="brand-font__role">{{ .role }}</p>
         <p class="brand-font__sample" style="{{ printf "font-family: var(--%s)" .var | safeCSS }}">{{ .sample }}</p>

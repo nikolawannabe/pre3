@@ -4,7 +4,7 @@
 */ -}}
 {{- $decoration := false -}}
 {{- with .Params.decoration -}}
-  {{- with index site.Data "event-decorations" . -}}
+  {{- with index hugo.Data "event-decorations" . -}}
     {{- $decoration = . -}}
   {{- else -}}
     {{- warnf "%s: decoration %q is not in data/event-decorations.yaml" $.File.Path . -}}

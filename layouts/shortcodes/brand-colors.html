@@ -14,7 +14,7 @@
     icons and buttons. Never put text in a pastel color; it is too light to read.
   </p>
   <div class="brand-colors">
-    {{- range site.Data.brand.colors }}
+    {{- range hugo.Data.brand.colors }}
       {{- $pastel := partial "brand-color.html" (print "brand-" .var) }}
       {{- $deep := partial "brand-color.html" (print "brand-" .var "-deep") }}
       <article class="brand-color" style="{{ printf "--pastel: var(--brand-%s); --deep: var(--brand-%s-deep)" .var .var | safeCSS }}">
@@ -42,7 +42,7 @@
 
   <h3>Neutrals</h3>
   <div class="brand-neutrals">
-    {{- range site.Data.brand.neutrals }}
+    {{- range hugo.Data.brand.neutrals }}
       {{- $hex := partial "brand-color.html" .var }}
       <div class="brand-neutral">
         <div class="brand-neutral__swatch" style="{{ printf "background-color: var(--%s)" .var | safeCSS }}"></div>

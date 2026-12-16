@@ -10,7 +10,7 @@
     that term. Like the brand colors, each term has a deep shade (for badges with white text) and a pastel tint.
   </p>
   <div class="brand-terms">
-    {{- range site.Data.terms.terms }}
+    {{- range hugo.Data.terms.terms }}
       <article class="brand-term" style="{{ printf "--term: %s; --term-tint: %s" .color .tint | safeCSS }}">
         <div class="brand-term__badge">
           <svg width="28" height="28" aria-hidden="true"><use href="#ico-term-{{ .icon }}"/></svg>

@@ -2,7 +2,7 @@
   The four terms with their dates (or "dates coming soon"), then the key dates of the year.
   From data/terms.yaml. Usage: {{< term-dates >}}. Styles: classes.css.
 */ -}}
-{{- $terms := site.Data.terms -}}
+{{- $terms := hugo.Data.terms -}}
 <ul class="term-list">
   {{- range $terms.terms }}
     <li class="term-list__item" style="{{ printf "--term: %s; --term-tint: %s" .color .tint | safeCSS }}">

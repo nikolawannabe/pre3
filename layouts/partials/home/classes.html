@@ -4,9 +4,9 @@
 */ -}}
 <section class="home-section">
   <h2 class="home-section__heading">{{ .heading }}</h2>
-  <p class="home-section__intro">{{ .intro }} {{ site.Data.classes.age_note }}</p>
+  <p class="home-section__intro">{{ .intro }} {{ hugo.Data.classes.age_note }}</p>
   <div class="class-cards">
-    {{- range site.Data.classes.classes }}
+    {{- range hugo.Data.classes.classes }}
       {{ partial "class-card.html" . }}
     {{- end }}
   </div>

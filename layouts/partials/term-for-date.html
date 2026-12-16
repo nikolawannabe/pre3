@@ -4,7 +4,7 @@
 */ -}}
 {{- $found := false -}}
 {{- $day := .Format "2006-01-02" -}}
-{{- range site.Data.terms.terms -}}
+{{- range hugo.Data.terms.terms -}}
   {{- if and .start .end (not $found) -}}
     {{- if and (ge $day ((time .start).Format "2006-01-02")) (le $day ((time .end).Format "2006-01-02")) -}}
       {{- $found = . -}}

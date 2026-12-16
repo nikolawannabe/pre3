@@ -2,8 +2,8 @@
   The site footer on every page. Text and link columns from data/footer.yaml; contact details, Jovial,
   Facebook and the address from data/contact.yaml. Styles: assets/ananke/css/footer.css.
 */ -}}
-{{- $f := site.Data.footer -}}
-{{- $c := site.Data.contact -}}
+{{- $f := hugo.Data.footer -}}
+{{- $c := hugo.Data.contact -}}
 <footer class="site-footer">
   <div class="site-footer__inner">
     <section class="site-footer__about" aria-label="About {{ site.Title }}">

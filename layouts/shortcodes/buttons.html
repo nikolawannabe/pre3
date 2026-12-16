@@ -3,7 +3,7 @@
     {{< buttons "Register on Jovial|https://www.jovial.org/peninsulacoop/hello" "Email us|mailto:..." >}}
   Use "jovial" or "family-portal" as the url to link to the addresses in data/contact.yaml.
 */ -}}
-{{- $named := dict "jovial" site.Data.contact.jovial.register "family-portal" site.Data.contact.jovial.family_portal "email" (print "mailto:" site.Data.contact.email) -}}
+{{- $named := dict "jovial" hugo.Data.contact.jovial.register "family-portal" hugo.Data.contact.jovial.family_portal "email" (print "mailto:" hugo.Data.contact.email) -}}
 {{- $buttons := slice -}}
 {{- range .Params -}}
   {{- $parts := split . "|" -}}

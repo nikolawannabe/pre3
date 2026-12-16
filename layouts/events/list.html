@@ -13,7 +13,7 @@
         {{- range . }}{{ partial "event-card.html" . }}{{ end }}
       </div>
     {{- else }}
-      <p class="events-empty">No upcoming events right now. Check back soon, or <a href="{{ site.Data.contact.facebook }}">follow us on Facebook</a>.</p>
+      <p class="events-empty">No upcoming events right now. Check back soon, or <a href="{{ hugo.Data.contact.facebook }}">follow us on Facebook</a>.</p>
     {{- end }}
 
     {{- with $past }}
