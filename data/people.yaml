@@ -21,9 +21,8 @@ parent_educators:
   people:
     - name: Nicole Harris
       role: Parent educator
-      bio: Nicole joined us as a parent educator in 2026. Bio coming soon!
+      bio: Nicole first joined Peninsula Pre3 as a parent in 2004 and later served as the classroom teacher from 2006 to 2011. A Peninsula resident since 1997, she has raised her family here, owned a local business, and built a career in marine science education and community engagement with NOAA and local nonprofits. Nicole is delighted to return to the Pre3 family as a Parent Education Instructor, sharing experiences, navigating the joys and challenges of parenting, and supporting young families as they learn and grow together.
       photo: nicole-harris.jpg   # cropped to a square around the face
-      # TODO: add Nicole's bio here (bio: ...) when it arrives
   empty_note: We're welcoming new parent educators soon. Check back to meet them.
 
 # Quotes from Pre-3 parents (the home page shows one of its own, in data/home.yaml)
